@@ -1,3 +1,12 @@
+#####0.1.2
+- Match popovers menu items with Gtk
+- Make calendar dates more clear
+- Calendar is not a circus
+- Notifications actions improvements
+- Calendar and Messages placeholder improvements (we cant change icons here, the are hardcoded)
+
+---
+
 #####0.1.1
 - Notifications fixes
 - Calendar fixes
