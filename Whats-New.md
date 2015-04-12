@@ -1,3 +1,8 @@
+#####0.1.4
+- Make sliders identical to Evopop Gtk 
+
+---
+
 #####0.1.3
 - Fix for system menu item extensions (last child - might not always be a cancel action)
 
