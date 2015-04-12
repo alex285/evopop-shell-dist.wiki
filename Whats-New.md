@@ -1,6 +1,7 @@
 #####0.1.6
 - Make separators similar to GTK 
 - But remove them from aggregate menu (useless)
+
 ---
 
 #####0.1.5
