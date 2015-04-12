@@ -1,3 +1,8 @@
+#####0.1.3
+- Fix for system menu item extensions (last child - might not always be a cancel action)
+
+---
+
 #####0.1.2
 - Match popovers menu items with Gtk
 - Make calendar dates more clear
