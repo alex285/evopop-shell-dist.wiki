@@ -1,3 +1,8 @@
+#####0.1.5
+- AltTab initial support. Really quick. Need to rework OSD 
+
+---
+
 #####0.1.4
 - Make sliders identical to Evopop Gtk 
 
