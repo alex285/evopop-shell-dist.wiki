@@ -1,3 +1,10 @@
+#####0.1.7
+- Support Ibus candidate menu 
+- Fix calendar active  bug
+- Fix arrows on app switching
+
+---
+
 #####0.1.6
 - Make separators similar to GTK 
 - But remove them from aggregate menu (useless)
